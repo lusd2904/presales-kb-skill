@@ -12,7 +12,7 @@
 futai-presales-kb-skill/
 ├── README.md
 └── skills/
-    └── futai-presales-kb/
+    └── presales-kb/
         ├── SKILL.md                             # 技能总控（第零原则 + A–O 红线 + Word 规范 + 作业路由）
         ├── references/
         │   ├── 00_写作去AI味与Word排版总规范.md
@@ -35,11 +35,11 @@ futai-presales-kb-skill/
 
 ## 安装方式
 
-将本仓库中的 `skills/futai-presales-kb` 复制或软链接至对应 AI 编程助手的 skills 目录即可使用：
+将本仓库中的 `skills/presales-kb` 复制或软链接至对应 AI 编程助手的 skills 目录即可使用：
 
-- Codex：`~/.codex/skills/futai-presales-kb`
-- Claude Code：`~/.claude/skills/futai-presales-kb`
-- Gemini / Antigravity：`~/.gemini/config/skills/futai-presales-kb`
+- Codex：`~/.codex/skills/presales-kb`
+- Claude Code：`~/.claude/skills/presales-kb`
+- Gemini / Antigravity：`~/.gemini/config/skills/presales-kb`
 
 ---
 
