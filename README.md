@@ -1,4 +1,4 @@
-# futai-presales-kb-skill（政企数字化售前与交付全流程知识库体系 Skill）
+# presales-kb-skill（政企数字化售前与交付全流程知识库体系 Skill）
 
 面向 **智慧水务、智慧环保、无废城市/固废、再生资源、城市生命线** 等政企数字化项目的标准化售前与交付知识库 Skill，兼容 **Antigravity / Codex / Claude Code / Gemini CLI**。
 
@@ -9,7 +9,7 @@
 ## 目录结构
 
 ```text
-futai-presales-kb-skill/
+presales-kb-skill/
 ├── README.md
 └── skills/
     └── presales-kb/
