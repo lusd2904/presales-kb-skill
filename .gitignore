@@ -1,0 +1,35 @@
+# OS & Office temp
+.DS_Store
+~$*
+*.tmp
+
+# Strictly prohibit committing any source code or executable scripts to this public repo
+*.py
+*.pyc
+*.pyo
+*.sh
+*.bash
+*.zsh
+*.js
+*.ts
+*.go
+*.rs
+*.java
+*.c
+*.cpp
+scripts/
+__pycache__/
+.venv/
+venv/
+
+# Strictly prohibit committing local private databases, caches, or raw customer files
+*.db
+*.sqlite
+*.jsonl
+master_catalog.*
+duplicates_and_versions.csv
+scan_cache/
+worker_batches/
+投标业绩自动匹配表.csv
+标准单价参考库.csv
+标准SKU价格字典.csv
